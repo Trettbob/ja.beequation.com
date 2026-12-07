@@ -5,7 +5,47 @@
     <link>https://ja.beequation.com/blog/</link>
     <description>Beequationのニュース、算数のアイデア、新しいガイドをお届けします。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ja.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>九九の7の段の覚え方：きまりとパズルで練習</title>
+      <link>https://ja.beequation.com/learn/seven-times-table.html?utm_source=rss</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>九九の7の段を、覚えている九九から考える保護者向けガイド。7このまとまりの図、唱え方の表、忘れた答えの求め方、ばらばら練習と短いパズルを答え付きで紹介します。</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ja.beequation.com/learn/seven-times-table.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>算数が早く終わった子へのパズル：小学1〜6年生・答え付き</title>
+      <link>https://ja.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <description>算数が早く終わった子に渡せる、学年別のパズル6問。問題・ヒント・発展の問いと解答をそろえ、既習内容に合わせた選び方と自己採点の進め方を紹介します。</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ja.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>読みやすい無料の算数プリント：大きな文字・触図・EPUBの選び方</title>
+      <link>https://ja.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <description>小学生の算数プリントを、見え方や読み方に合わせて選ぶガイド。大きな文字、Easy Read、触図PDF、EPUBの使い方と印刷方法、日本語の点字ファイルの提供状況を紹介します。</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ja.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>大人の暗算を速くするには？計算のコツと毎日の練習方法</title>
+      <link>https://ja.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <description>大人の暗算は、数に合う計算方法を選ぶ練習から。分けて計算、きりのいい数への調整、2倍と半分を例題で確認。1日5分の練習案と解き方つきの10問を紹介します。</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ja.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
